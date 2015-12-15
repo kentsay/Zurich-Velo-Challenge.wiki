@@ -39,6 +39,7 @@ During the semester we decide to change the layer to the Stadtplan instead of th
  
 ### The rental stations & real-time information (“Züri rollt”)
 We are using the volley library to download the geojson of the rental stations. The are displayed with little markers on the map. With the gained real-time information downloaded on opening the app, one can click the marker and see the available bikes. Due to winter time, several stations are closed and do not provide information during the development phase. The ones which are operating show feasible information. We assume, that all stations would provide information if operating.
+Since one of the datasets doesn't have unique keys for the rental stations, we have to match the data by checking the coordinate values. Another problem is that the location of "Züri rollt Bürkliplatz" and "Züri rollt HB Süd" are inconsistent in 2 datasets (Probably because the stations have moved but the dataset is not updated).
  
 
 ### The routing service
